@@ -1,1 +1,1 @@
-![Class Diagram](www.kasperhdl.dk/TinyGrabs/25-03-2015-19-31-40-9ae3.png)
+![Class Diagram](http://kasperhdl.dk/TinyGrabs/Class-Diagram.png)
