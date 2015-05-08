@@ -4,7 +4,7 @@
 |_Base level_          |_Controller Support_    |_Particle system_   |
 |_Player Attack_       |Weapon types            |Skill system        |
 |_Player levels_       |_Sounds_                |Level up attributes |
-|_Player UI_           |_Graphics_ and Animation|                    |
+|_Player UI_           |Graphics and Animation  |                    |
 |_Main Menu Screen_    |Level Design            |                    |
 |_Dynamic Camera_      |_Shop menu state_       |                    |
 |_Screen Shake_        |_Enemy Types_           |                    |
