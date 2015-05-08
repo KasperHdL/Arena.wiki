@@ -11,7 +11,7 @@ There is no keyboard support.
 |**Game**        |                  |
 |:--------------:|:----------------:|
 |**Action**      |**Button**        |
-|*_Attack_       |R1                |
+|*_Attack_       |L1                |
 |_Move_          |Left analog stick |
 |_Rotation_      |Right analog stick|
 
