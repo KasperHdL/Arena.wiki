@@ -1,4 +1,5 @@
-In its current state the game is simple.
+The game is a Rogue-like-like game, though in its current state the game is simple.
+In future production it is hoped to create something that more Rogue-like
 
 ###Menu State
 * When starting the game, the users are prompted to join the game and select their colours.
