@@ -30,4 +30,4 @@ To get PS3 controllers to work on a PC the program Scarlet Crush has been used t
 Link: http://forums.pcsx2.net/Thread-XInput-Wrapper-for-DS3-and-Play-com-USB-Dual-DS2-Controller
 
 
-*In the start of the game you start with only a melee weapon. To use a ranged attack you have to buy a bow, which will disable your melee attack and enable ranged attack.
+*_In the start of the game you start with only a melee weapon. To use a ranged attack you have to buy a bow, which will disable your melee attack and enable ranged attack._
