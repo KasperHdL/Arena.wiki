@@ -5,8 +5,7 @@
 ![Class Diagram](http://kasperhdl.dk/TinyGrabs/Class-Diagram.png)
 
 ###Dependencies:
-![Dependencies](https://github.com/KasperHdL/OOSE2015/blob/master/UML-diagrams/circular.png)7
-
+![Dependencies](https://github.com/KasperHdL/OOSE2015/blob/master/UML-diagrams/circular.png)
 
 ###Everything:
 ![Everything](https://github.com/KasperHdL/OOSE2015/blob/master/UML-diagrams/everything.png)
