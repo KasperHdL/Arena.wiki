@@ -11,8 +11,7 @@ There is no keyboard support.
 |**Game**        |                  |
 |:--------------:|:----------------:|
 |**Action**      |**Button**        |
-|*_Melee Attack_ |L1                |
-|*_Ranged Attack_|R1                |
+|*_Melee Attack_ |R1                |
 |_Move_          |Left analog stick |
 |_Rotation_      |Right analog stick|
 
