@@ -1,5 +1,4 @@
-Game is played with controller.
-There is is singleplayer keyboard support.
+The game is meant to be played with controller. But there is a release with singleplayer keyboard release.
 
 ###Main Menu###
 | |Controller|Keyboard|
