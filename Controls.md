@@ -1,21 +1,24 @@
 Game is played with controller.
-There is no keyboard support.
+There is is singleplayer keyboard support.
 
-|**Main Menu**  |Controller|Keyboard|
+###Main Menu###
+| |Controller|Keyboard|
 |:-------------:|:------------:|:------------:|
 |**Action**     |**Button**    |**Key**    |
 |_Join Game_    |Start         |_no button_|
 |_Start game_   |Select        |Space|
 |_Switch Colour_|Left and Right|Left and Right arrow keys or A and D|
 
-|**Game**        |Controller|Keyboard|
+###In-Game###
+|        |Controller|Keyboard|
 |:--------------:|:----------------:|:------------:|
 |**Action**      |**Button**        |**Key**    |
 |*_Attack_       |R1                |Mouse Left Click|
 |_Move_          |Left analog stick |W, A, S and D|
 |_Rotation_      |Right analog stick|Aim with the mouse|
 
-|**Shop Menu**  |Controller|Keyboard|
+###Shop Menu###
+| |Controller|Keyboard|
 |:-------------:|:---------------:|:------------:|
 |**Action**     |**Button**       |**Key**    |
 |_Up_           |Up               |W or Up Arrow|
