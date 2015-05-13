@@ -1,26 +1,30 @@
 Game is played with controller.
 There is no keyboard support.
 
-|**Main Menu**  |              |
-|:-------------:|:------------:|
-|**Action**     |**Button**    |
-|_Join Game_    |Start         |
-|_Start game_   |Select        |
-|_Switch Colour_|Left and Right|
+|**Main Menu**  |Controller|Keyboard|
+|:-------------:|:------------:|:------------:|
+|**Action**     |**Button**    |**Key**    |
+|_Join Game_    |Start         |_no button_|
+|_Start game_   |Select        |Space|
+|_Switch Colour_|Left and Right|Left and Right arrow keys or A and D|
 
-|**Game**        |                  |
-|:--------------:|:----------------:|
-|**Action**      |**Button**        |
-|*_Attack_       |R1                |
-|_Move_          |Left analog stick |
-|_Rotation_      |Right analog stick|
+|**Game**        |Controller|Keyboard|
+|:--------------:|:----------------:|:------------:|
+|**Action**      |**Button**        |**Key**    |
+|*_Attack_       |R1                |Mouse Left Click|
+|_Move_          |Left analog stick |W, A, S and D|
+|_Rotation_      |Right analog stick|Aim with the mouse|
 
-|**Shop Menu**  |                 |
-|:-------------:|:---------------:|
-|**Action**     |**Button**       |
-|_Up_           |Up               |
-|_Down_         |Down             |
-|_Select_       |Cross or Square  |
+|**Shop Menu**  |Controller|Keyboard|
+|:-------------:|:---------------:|:------------:|
+|**Action**     |**Button**       |**Key**    |
+|_Up_           |Up               |W or Up Arrow|
+|_Down_         |Down             |S or Down Arrow|
+|_Select_       |Cross or Square  |Space or Mouse Click|
+
+
+
+##Controller Setup##
 
 Game is tested using PS3 controllers.
 
